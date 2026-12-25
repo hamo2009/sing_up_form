@@ -1,0 +1,37 @@
+.form {
+  background: white;
+  padding: 3.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 0.7rem 0 rgba(0, 0, 0, 0.15);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 1.8rem;
+  background: #38cc8c;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-btn:hover {
+  background: #2fb67d;
+}
+
+.terms {
+  color: #b9b6d3;
+  font-size: 1.1rem;
+  text-align: center;
+  line-height: 1.6;
+  margin-top: 1.5rem;
+}
+
+.terms span {
+  color: #ff7979;
+  font-weight: bold;
+  cursor: pointer;
+}

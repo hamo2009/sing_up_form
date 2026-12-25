@@ -1,0 +1,31 @@
+.input-group {
+  margin-bottom: 2rem;
+}
+
+.input {
+  width: 100%;
+  padding: 1.7rem;
+  border: 0.1rem solid #dedede;
+  border-radius: 0.5rem;
+  outline: none;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #3e3c49;
+}
+
+.input:focus {
+  border-color: #6055a5;
+}
+
+.input.error {
+  border: 0.2rem solid #ff7979;
+  background-image: none;
+}
+
+.error-text {
+  color: #ff7979;
+  font-size: 1.1rem;
+  font-style: italic;
+  text-align: right;
+  margin-top: 0.7rem;
+}
